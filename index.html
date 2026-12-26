@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101513" />
+  <link rel="icon" href="data:," />
+  <title>ANTES DEL AGUA — Una historia de supervivencia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="scene" aria-label="Vista del interior derrumbado; usa las acciones para avanzar y rescatar a Mara"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">A</span><span>ANTES <i>DEL</i> AGUA</span></div>
+      <div class="chapter">CAPÍTULO 01 <span>·</span> EL DERRUMBE</div>
+      <button class="sound-toggle" id="soundToggle" aria-label="Activar o silenciar ambiente"><span class="sound-icon">◖</span><span>SONIDO</span></button>
+    </header>
+    <section class="hud" aria-label="Estado de la partida">
+      <div class="timer-card panel"><span class="eyebrow">TIEMPO RESTANTE</span><strong id="timer">10:00</strong><div class="timer-track"><span id="timerFill"></span></div></div>
+      <div class="location-card"><span class="live-dot"></span><span id="location">ATRIO · NIVEL 0</span></div>
+      <div class="vitals panel"><div class="vital-title"><span class="eyebrow">ESTADO</span><span id="conditionText">HERIDO LEVE</span></div><div class="vital-row"><span>ENERGÍA</span><div class="meter"><i id="energyFill"></i></div><b id="energyNum">78</b></div><div class="vital-row"><span>ALTURA DEL AGUA</span><div class="meter water"><i id="waterFill"></i></div><b id="waterNum">08%</b></div></div>
+    </section>
+    <section class="radio panel" id="radioPanel" aria-live="polite"><div class="radio-head"><span class="radio-dot"></span><span>SEÑAL DE MARA</span><span class="signal" id="signal">▂ ▄ ▆</span></div><p id="dialogue">— ¿Leo? Estoy aquí... no puedo mover la pierna.</p><div class="signal-line"><span id="dialogueCaption">La voz llega desde algún lugar bajo el agua.</span></div></section>
+    <div class="scene-label"><span class="scene-coord" id="sceneCoord">SECTOR A–01</span><span class="scene-hint" id="sceneHint">Busca una salida entre los escombros</span></div>
+    <section class="mission-panel panel" id="missionPanel"><div class="mission-icon">✳</div><div><span class="eyebrow">OBJETIVO ACTUAL</span><strong id="objective">Abre un paso entre los escombros.</strong></div><span class="step-count" id="stepCount">01 / 04</span></section>
+    <section class="action-dock" id="actionDock" aria-label="Acciones disponibles"></section>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="overlay intro" id="introOverlay"><div class="intro-content"><div class="intro-kicker"><span></span> UNA EXPERIENCIA NARRATIVA DE SUPERVIVENCIA</div><h1>ANTES<br><em>DEL</em> AGUA</h1><p class="intro-desc">Un edificio. Diez minutos. La persona que amas, al otro lado de los escombros.</p><div class="intro-rule"></div><p class="intro-story">El derrumbe te dejó atrapado. Mara está herida en una sala que se inunda. No hay un camino seguro. Solo decisiones y el tiempo que te queda.</p><button class="primary-button" id="startButton">ENTRAR AL DERRUMBE <span>↗</span></button><div class="intro-foot"><span>WASD / FLECHAS PARA EXPLORAR</span><span>RATÓN O ESPACIO PARA INTERACTUAR</span></div></div><div class="intro-note">UNA HISTORIA SOBRE LLEGAR A TIEMPO.</div></div>
+    <div class="overlay ending hidden" id="endingOverlay"><div class="ending-card"><div class="ending-kicker" id="endingKicker">FIN DE LA HISTORIA</div><h2 id="endingTitle">No llegaste tarde.</h2><p id="endingBody"></p><div class="ending-stats" id="endingStats"></div><button class="primary-button" id="restartButton">VOLVER A INTENTAR <span>↻</span></button></div></div>
+    <footer class="bottomline"><span>UNA HISTORIA INTERACTIVA</span><span>EL TIEMPO NO SE DETIENE <b>·</b> NI SIQUIERA CUANDO TÚ LO HACES</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
