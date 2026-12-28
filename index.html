@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#101513">
+<title>FLDSMDFR: El último estratega</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game-shell">
+  <header class="topbar"><div class="brand"><span class="brand-mark">風</span><div><b>FLDSMDFR</b><small>EL ÚLTIMO ESTRATEGA</small></div></div><div class="chapter"><span class="eyebrow">CAPÍTULO I · LAS RUTAS ROTAS</span><span class="chapter-title">Donde termina el camino</span></div><div class="top-right"><span class="weather"><i></i> OTOÑO · 18:42</span><button class="icon-btn" id="soundBtn" title="Silenciar sonido">♫</button><button class="icon-btn" id="pauseBtn" title="Pausa">Ⅱ</button></div></header>
+  <section class="game-layout">
+    <div class="world-wrap">
+      <canvas id="world" aria-label="Mundo del juego"></canvas>
+      <div class="world-vignette"></div>
+      <div class="map-label"><span class="pin">⌖</span><span><b>VALLE DE AKIYAMA</b><small>Prefectura de Nagano · 4 km al refugio</small></span></div>
+      <div class="alert-pill"><span class="pulse"></span> SEÑAL DÉBIL <b>02:17</b></div>
+      <div class="compass"><span>N</span><div class="compass-dial">⌖</div><small>NE</small></div>
+      <div class="objective-card"><div class="objective-symbol">◈</div><div><small>OBJETIVO PRINCIPAL</small><b id="objectiveTitle">Reparar el repetidor</b><span id="objectiveText">Busca piezas en el depósito ferroviario.</span></div><span class="objective-distance">E</span></div>
+      <div class="toast" id="toast"></div>
+      <div class="touch-controls" aria-label="Controles táctiles"><div class="touch-dpad"><button data-hold="up">▲</button><div><button data-hold="left">◀</button><button data-hold="down">▼</button><button data-hold="right">▶</button></div></div><div class="touch-actions"><button data-tap="interact">E</button><button data-tap="attack">⚔</button></div></div>
+      <div class="start-screen" id="startScreen"><div class="title-kicker"><span>UNA HISTORIA DE</span><i>⊹</i><span>SUPERVIVENCIA Y ESTRATEGIA</span></div><h1>FLDSMDFR</h1><h2>EL ÚLTIMO ESTRATEGA</h2><p>El mundo se rompió en rutas. Lo que importa<br>es a quién decides llevar contigo.</p><button id="startBtn" class="primary-btn">COMENZAR AVENTURA <span>→</span></button><div class="start-foot">PULSA PARA JUGAR · PARTIDA GUARDADA AUTOMÁTICAMENTE</div></div>
+      <div class="modal hidden" id="modal"><div class="modal-card" id="modalCard"></div></div>
+      <div class="hud-bottom"><div class="player-stats"><div class="portrait">伊</div><div class="stat-stack"><div class="stat-label"><b>IVÁN CASTIÑEIRA</b><span id="levelText">NIV. 01 · TÁCTICO</span></div><div class="bar hp"><span id="hpBar"></span></div><div class="bar resolve"><span id="resolveBar"></span></div></div></div><div class="quickbar"><button class="quick-slot active" data-action="attack"><span>⚔</span><small>Q</small><label>FILO</label></button><button class="quick-slot" data-action="dodge"><span>➜</span><small>ESPACIO</small><label>ESQUIVA</label></button><button class="quick-slot" data-action="special"><span>✦</span><small>R</small><label>CONSTELACIÓN</label></button><button class="quick-slot" data-action="tactical"><span>◉</span><small>T</small><label>TACTICAL</label></button></div><div class="resources"><div class="resource"><span>◈</span><b id="scrap">12</b><small>PIEZAS</small></div><div class="resource"><span>◇</span><b id="food">8</b><small>RACIONES</small></div><div class="resource"><span>⌘</span><b id="allies">1</b><small>ALIADOS</small></div></div></div>
+    </div>
+    <aside class="side-panel"><div class="side-head"><div><span class="eyebrow">CUADERNO DE CAMPO</span><h3>La ruta importa.</h3></div><button class="more-btn">···</button></div><div class="nav-tabs"><button class="tab active" data-tab="mission">MISIÓN</button><button class="tab" data-tab="supplies">SUMINISTROS</button><button class="tab" data-tab="crew">COMPAÑÍA</button></div><div class="side-content" id="sideContent"></div><div class="route-card"><div class="route-head"><span>RED DE SUMINISTRO</span><b id="networkPct">18%</b></div><div class="route-line"><span style="width:18%"></span></div><div class="route-nodes"><i class="done"></i><i class="current"></i><i></i><i></i><i></i></div><div class="route-foot"><span>REFUGIO</span><span>AKIYAMA</span><span>MIYAZAKI</span></div></div><div class="side-footer"><span class="save-dot"></span> PROGRESO GUARDADO <span>·</span> <b>LOTE 01</b></div></aside>
+  </section>
+  <footer class="controlbar"><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVERSE</span><kbd>E</kbd><span>INTERACTUAR</span></div><div><kbd>Q</kbd><span>ATACAR</span><kbd>SHIFT</kbd><span>ESQUIVAR</span><kbd>F</kbd><span>REGISTRAR</span></div><div class="footer-right"><button id="mapBtn">⌖ MAPA</button><button id="menuBtn">☰ MENÚ</button></div></footer>
+</main><script src="game.js"></script>
+</body></html>
